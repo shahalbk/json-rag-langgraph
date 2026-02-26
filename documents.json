@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "title": "Artificial Intelligence",
+    "content": "Artificial Intelligence enables machines to mimic human intelligence. It encompasses various techniques that allow computers to perform tasks that typically require human cognition such as understanding language, recognizing patterns, and making decisions.",
+    "category": "AI"
+  },
+  {
+    "id": "2",
+    "title": "Deep Learning",
+    "content": "Deep Learning is a subset of machine learning based on neural networks with many layers. These deep neural networks learn representations of data with multiple levels of abstraction. Deep learning has enabled major advances in computer vision, speech recognition, and natural language processing.",
+    "category": "ML"
+  },
+  {
+    "id": "3",
+    "title": "Machine Learning",
+    "content": "Machine Learning is a field of AI that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that can access data and use it to learn for themselves.",
+    "category": "ML"
+  },
+  {
+    "id": "4",
+    "title": "Natural Language Processing",
+    "content": "Natural Language Processing (NLP) is a branch of artificial intelligence that helps computers understand, interpret, and manipulate human language. NLP combines computational linguistics with statistical, machine learning, and deep learning models.",
+    "category": "AI"
+  },
+  {
+    "id": "5",
+    "title": "Vector Databases",
+    "content": "Vector databases are specialized databases designed to store and query high-dimensional vectors. They are commonly used in machine learning applications for similarity search and nearest neighbor queries. FAISS and Chroma are popular vector database solutions.",
+    "category": "Database"
+  }
+]
